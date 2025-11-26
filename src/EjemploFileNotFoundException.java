@@ -1,7 +1,16 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    public static void main(String[] args) {
+import java.io.*;
 
+public class EjemploFileNotFoundException {
+    public static void main(String[] args) {
+        String nombreArchivo = "archivo.txt";
+
+        try {
+            FileReader lector = new FileReader(nombreArchivo);
+
+            System.out.println("El archivo se ha abierto!");
+        }
+        catch (FileNotFoundException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
     }
 }
